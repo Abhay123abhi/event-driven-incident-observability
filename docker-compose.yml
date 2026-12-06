@@ -223,7 +223,7 @@ services:
     networks: [backend]
 
   loki:
-    image: grafana/loki:3.7.10
+    image: grafana/loki:3.7.11
     restart: unless-stopped
     mem_limit: 256m
     logging: *local-logging
