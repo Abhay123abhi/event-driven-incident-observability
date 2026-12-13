@@ -29,7 +29,7 @@
         <java.version>25</java.version>
         <spring-cloud.version>2026.0.0</spring-cloud.version>
         <springdoc.version>3.2.1</springdoc.version>
-        <loki4j.version>2.1.0</loki4j.version>
+        <loki4j.version>2.1.1</loki4j.version>
         <testcontainers.version>2.0.5</testcontainers.version>
         <maven.compiler.release>${java.version}</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
